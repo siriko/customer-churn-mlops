@@ -1,0 +1,19 @@
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Local MLflow experiment data
+mlruns/
+mlflow.db
+
+# Local datasets
+data/
+
+# Environment variables and secrets
+.env
+.env.*
